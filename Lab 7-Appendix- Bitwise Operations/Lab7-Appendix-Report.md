@@ -38,7 +38,7 @@ The program prints the register value after each operation.
 
 
 **Result**:
-![Exercise 1 Output](<\Results & Screenshots\ex1-output.png>)
+![Exercise 1 Output](<Results & Screenshots/ex1-output.png>)
 
 ---
 
@@ -48,7 +48,7 @@ Task: Write a C program that uses an enum to represent the three traffic-light s
 **Source Code**: [View Exercise 2 Code](<\Code & Execution\ex2.c>)
 
 **Result**:
-![Exercise 2 Output](<\Results & Screenshots\ex2-output.png>)
+![Exercise 2 Output](<Results & Screenshots/ex2-output.png>)
 
 ---
 **Exercise 3** — Sensor Input Using typedef and volatile
@@ -60,12 +60,12 @@ Implementation: The statement typedef unsigned char uint8; creates an alternativ
 
 **Result**:
 
-![Exercise 3 Output](<\Results & Screenshots\ex3-output.png>)
+![Exercise 3 Output](<Results & Screenshots/ex3-output.png>)
 
 
 **Additional Test**: An edge-case output screenshot is included to document an additional test of the sensor-value program.
 
-![Exercise 3 Edge-Case Output](<\Results & Screenshots\ex3-edgeCase-output.png>)
+![Exercise 3 Edge-Case Output](<Results & Screenshots/ex3-edgeCase-output.png>)
 
 
 --- 
@@ -80,7 +80,7 @@ Task: Write a C program that defines a structure named SensorData containing two
 
 
 
-![Exercise 4 Output](<\Results & Screenshots\ex4-output.png>)
+![Exercise 4 Output](<Results & Screenshots/ex4-output.png>)
 
 
 --- 
